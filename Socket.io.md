@@ -13,6 +13,16 @@
 }
 ```
 
+* ### SELECT_ACCOUNT
+**Descripción:** Envía que cuenta utilizar 
+
+**Response:**
+```ts
+{
+    id:Number
+}
+```
+
 ## Server
 
 * ### SERVER_STATUS
